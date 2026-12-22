@@ -3,4 +3,4 @@
 *.ipynb_checkpoints
 *.png
 *.pdf
-
+!*presentation.pdf
